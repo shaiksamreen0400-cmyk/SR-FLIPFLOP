@@ -1,0 +1,10 @@
+SR Flip-Flop Output
+
+S R | Q
+------------
+0 0 | No Change
+1 0 | 1
+0 1 | 0
+1 1 | Invalid (X)
+
+Simulation completed successfully.
